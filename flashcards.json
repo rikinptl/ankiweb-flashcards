@@ -1,0 +1,44 @@
+{
+  "flashcards": [
+    {
+      "front": "What is the capital of France?",
+      "back": "Paris"
+    },
+    {
+      "front": "What is 2 + 2?",
+      "back": "4"
+    },
+    {
+      "front": "What is the largest planet in our solar system?",
+      "back": "Jupiter"
+    },
+    {
+      "front": "What is the chemical symbol for gold?",
+      "back": "Au"
+    },
+    {
+      "front": "Who painted the Mona Lisa?",
+      "back": "Leonardo da Vinci"
+    },
+    {
+      "front": "What is the speed of light?",
+      "back": "299,792,458 meters per second"
+    },
+    {
+      "front": "What is the smallest country in the world?",
+      "back": "Vatican City"
+    },
+    {
+      "front": "What is the longest river in the world?",
+      "back": "Nile River"
+    },
+    {
+      "front": "What year did World War II end?",
+      "back": "1945"
+    },
+    {
+      "front": "What is the currency of Japan?",
+      "back": "Yen"
+    }
+  ]
+}
