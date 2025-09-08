@@ -1,44 +1,25 @@
 {
+  "deck_name": "trial2",
   "flashcards": [
     {
-      "front": "What is the capital of France?",
-      "back": "Paris"
+      "front": "What is the capital of Australia?",
+      "back": "Canberra"
     },
     {
-      "front": "What is 2 + 2?",
-      "back": "4"
+      "front": "Who wrote 'To Kill a Mockingbird'?",
+      "back": "Harper Lee"
     },
     {
-      "front": "What is the largest planet in our solar system?",
-      "back": "Jupiter"
+      "front": "What is the largest mammal in the world?",
+      "back": "Blue whale"
     },
     {
-      "front": "What is the chemical symbol for gold?",
-      "back": "Au"
+      "front": "In which year did the Berlin Wall fall?",
+      "back": "1989"
     },
     {
-      "front": "Who painted the Mona Lisa?",
-      "back": "Leonardo da Vinci"
-    },
-    {
-      "front": "What is the speed of light?",
-      "back": "299,792,458 meters per second"
-    },
-    {
-      "front": "What is the smallest country in the world?",
-      "back": "Vatican City"
-    },
-    {
-      "front": "What is the longest river in the world?",
-      "back": "Nile River"
-    },
-    {
-      "front": "What year did World War II end?",
-      "back": "1945"
-    },
-    {
-      "front": "What is the currency of Japan?",
-      "back": "Yen"
+      "front": "What is the chemical symbol for silver?",
+      "back": "Ag"
     }
   ]
 }
